@@ -1,4 +1,4 @@
-name: "RSS Podcast Generator (LinkedIn Learning demo)"
+name: "RSS Feed/Podcast Generator (LinkedIn Learning demo)"
 author: "Chris Alexander"
 description: "Generates an RSS feed for a podcast from a YAML file"
 runs:
