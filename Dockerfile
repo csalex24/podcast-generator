@@ -1,6 +1,6 @@
 FROM ubuntu:latest
 
-RUN apt-get update && apt-get install -y python3.14 python3-pip git
+RUN apt-get update && apt-get install -y python3.14.2 python3-full python3-pip git
 
 RUN pip install PyYAML
 
