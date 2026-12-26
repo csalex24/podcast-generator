@@ -1,12 +1,6 @@
 FROM ubuntu:latest
 
-RUN <<EOF
-apt-get update
-apt-get install -y curl
-python3.10
-python3-pip
-git
-EOF
+RUN apt-get update && apt-get install -y python3.10 python3-pip git
 
 RUN pip3 install PyYAML
 
